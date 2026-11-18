@@ -1,11 +1,8 @@
 import { ArrowDown, LibraryBig } from 'lucide-react'
 import { ChapterCard } from '../components/home/ChapterCard'
 import { CuboidLattice } from '../components/home/CuboidLattice'
-import { chapters, examScopeLabels } from '../data/registry'
+import { chapters } from '../data/registry'
 import { useDocumentTitle } from '../lib/useDocumentTitle'
-import type { ExamScope } from '../types/chapter'
-
-const SCOPES: ExamScope[] = ['midterm', 'final']
 
 export function HomePage() {
   useDocumentTitle()
@@ -51,20 +48,11 @@ export function HomePage() {
               <span className="font-mono">{totalMcqs}</span> quiz questions and{' '}
               <span className="font-mono">{totalWritten}</span> written questions.
             </p>
-            {SCOPES.map((scope) => {
-              const group = chapters.filter((chapter) => chapter.meta.examScope === scope)
-              if (group.length === 0) return null
-              return (
-                <div key={scope} className="mt-8">
-                  <h3 className="mb-4 text-lg font-semibold">{examScopeLabels[scope]} chapters</h3>
-                  <div className="grid gap-4">
-                    {group.map((chapter, index) => (
-                      <ChapterCard key={chapter.meta.slug} chapter={chapter} index={index} />
-                    ))}
-                  </div>
-                </div>
-              )
-            })}
+            <div className="mt-8 grid gap-4">
+              {chapters.map((chapter, index) => (
+                <ChapterCard key={chapter.meta.slug} chapter={chapter} index={index} />
+              ))}
+            </div>
           </>
         )}
       </section>

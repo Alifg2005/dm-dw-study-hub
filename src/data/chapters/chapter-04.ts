@@ -7,7 +7,6 @@ const chapter: Chapter = {
     title: 'Pattern Mining: Basic Concepts and Methods',
     description:
       'Frequent itemsets and association rules, closed and max patterns, Apriori, FP-growth, and judging patterns with lift, chi-square, and null-invariant measures.',
-    examScope: 'midterm',
   },
 
   overview: [

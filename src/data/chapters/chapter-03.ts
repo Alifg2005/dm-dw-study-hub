@@ -7,7 +7,6 @@ const chapter: Chapter = {
     title: 'Data Warehousing and Analytical Processing',
     description:
       'Warehouse properties and architecture, data lakes and lakehouses, cubes and schemas, cube measures, OLAP operations, bitmap indexes, and column storage.',
-    examScope: 'midterm',
   },
 
   overview: [

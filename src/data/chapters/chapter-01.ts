@@ -7,7 +7,6 @@ const chapter: Chapter = {
     title: 'Introduction to Data Mining',
     description:
       'What data mining is, where it sits in knowledge discovery, the data it works on, the knowledge it produces, and its effect on society.',
-    examScope: 'midterm',
   },
 
   overview: [

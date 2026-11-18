@@ -1,4 +1,4 @@
-import type { Chapter, ExamScope } from '../types/chapter'
+import type { Chapter } from '../types/chapter'
 import { validateChapter } from './validation'
 
 const modules = import.meta.glob<{ default: Chapter }>('./chapters/chapter-*.ts', { eager: true })
@@ -26,9 +26,4 @@ export function getChapter(slug: string | undefined): Chapter | undefined {
 export function getAdjacentChapters(chapter: Chapter): { previous?: Chapter; next?: Chapter } {
   const index = chapters.indexOf(chapter)
   return { previous: chapters[index - 1], next: chapters[index + 1] }
-}
-
-export const examScopeLabels: Record<ExamScope, string> = {
-  midterm: 'Midterm',
-  final: 'Final',
 }

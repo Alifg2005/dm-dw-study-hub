@@ -7,7 +7,6 @@ const chapter: Chapter = {
     title: 'Data, Measurements, and Data Preprocessing',
     description:
       'Attribute types, statistics, similarity and distance measures, data quality, cleaning, integration, transformation, and dimensionality reduction.',
-    examScope: 'midterm',
   },
 
   overview: [

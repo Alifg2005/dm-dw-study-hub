@@ -1,15 +1,12 @@
 /** Text fields marked RichText support **bold term**, `code`, _{sub} and ^{sup}. */
 export type RichText = string
 
-export type ExamScope = 'midterm' | 'final'
-
 export interface ChapterMeta {
   number: number
   /** Must equal the file name without extension, for example "chapter-01". */
   slug: string
   title: string
   description: string
-  examScope: ExamScope
 }
 
 export interface DataTable {

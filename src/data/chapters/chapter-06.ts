@@ -7,7 +7,6 @@ const chapter: Chapter = {
     title: 'Classification: Basic Concepts',
     description:
       'Decision trees, Naive Bayes, k-Nearest Neighbors, case-based reasoning, linear and logistic regression, gradient descent, and evaluating classifiers.',
-    examScope: 'midterm',
   },
 
   overview: [

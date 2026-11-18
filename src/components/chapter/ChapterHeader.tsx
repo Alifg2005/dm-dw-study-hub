@@ -1,5 +1,4 @@
 import { NavLink } from 'react-router-dom'
-import { examScopeLabels } from '../../data/registry'
 import type { ChapterMeta } from '../../types/chapter'
 
 const tabs = [
@@ -14,8 +13,6 @@ export function ChapterHeader({ meta }: { meta: ChapterMeta }) {
       <div className="mx-auto max-w-7xl px-4 pt-8 sm:px-6 md:pt-12">
         <p className="text-sm text-ink-soft">
           <span className="font-medium text-accent-text">Chapter {meta.number}</span>
-          {' '}
-          for the {examScopeLabels[meta.examScope].toLowerCase()}
         </p>
         <h1 className="mt-1 max-w-4xl font-display text-3xl font-semibold leading-tight tracking-tight md:text-5xl">
           {meta.title}

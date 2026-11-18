@@ -90,7 +90,6 @@ export default chapter;
 ```
 
 - `meta.slug` must equal the file name without the extension (`chapter-07`), and `meta.number` must match it.
-- `meta.examScope` is `'midterm'` or `'final'`. It groups chapters on the home page.
 - Rich text supports `**term**`, `` `code` ``, `_{sub}`, and `^{sup}`. Nothing else.
 - Omit a section by leaving its array empty. Never pad a chapter to fill the template.
 
@@ -98,7 +97,11 @@ export default chapter;
 
 1. Supplied course material is the primary and authoritative source. Read every slide or page, **including content only present in images** (formulas, tables, diagrams). Render those pages if text extraction misses them.
 2. Never invent facts, definitions, formulas, or numbers. Verify every worked calculation.
-3. Label content that goes beyond the source with a callout of tone `supplement`. Report source errors or inconsistencies with tone `source-note`, and do not silently change them.
+3. Label content that goes beyond the source with a callout of tone `supplement`. Study pages are for students only: never expose source-file errors, extraction problems, internal production notes, or editorial comments as callouts, and do not use tone `source-note` for them.
+   - When a source has an obvious typo or formatting error and the correct meaning can be established confidently, present the academically correct concept directly.
+   - When the correct meaning is uncertain, do not guess. Leave the uncertain detail out of the study content and mention it in the final implementation report.
+   - Keep all source-quality observations in the final report, not in the published study material.
+   - Do not add unnecessary references to slides or lecture files in study content.
 4. Do not copy slides. Write original explanations in clear academic English, keep technical terms in English, and keep paragraphs short.
 5. Cover all examinable topics. Topics a source marks as self-study still appear, labeled as such.
 6. If a file cannot be read or appears corrupted, report it. Never pretend it was processed.

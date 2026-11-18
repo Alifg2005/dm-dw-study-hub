@@ -1,6 +1,5 @@
 import { ArrowUpRight, BookOpen, ListChecks, PencilLine } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import { examScopeLabels } from '../../data/registry'
 import type { Chapter } from '../../types/chapter'
 
 export function ChapterCard({ chapter, index }: { chapter: Chapter; index: number }) {
@@ -19,9 +18,6 @@ export function ChapterCard({ chapter, index }: { chapter: Chapter; index: numbe
       </p>
       <div className="min-w-0">
         <div className="flex flex-wrap items-center gap-2">
-          <span className="rounded-md bg-accent-soft px-2 py-0.5 text-xs font-medium text-accent-text">
-            {examScopeLabels[meta.examScope]}
-          </span>
           <span className="text-xs text-ink-faint">Chapter {meta.number}</span>
         </div>
         <h3 className="mt-2 font-display text-xl font-semibold tracking-tight md:text-2xl">
