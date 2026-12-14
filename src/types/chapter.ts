@@ -7,6 +7,8 @@ export interface ChapterMeta {
   slug: string
   title: string
   description: string
+  /** Optional short notice shown as a red badge on the chapter card and chapter header. */
+  notice?: string
 }
 
 export interface DataTable {

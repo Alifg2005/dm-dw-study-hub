@@ -1,6 +1,7 @@
 import { ArrowUpRight, BookOpen, ListChecks, PencilLine } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import type { Chapter } from '../../types/chapter'
+import { ChapterNotice } from '../chapter/ChapterNotice'
 
 export function ChapterCard({ chapter, index }: { chapter: Chapter; index: number }) {
   const { meta, sections, mcqs, written } = chapter
@@ -19,6 +20,7 @@ export function ChapterCard({ chapter, index }: { chapter: Chapter; index: numbe
       <div className="min-w-0">
         <div className="flex flex-wrap items-center gap-2">
           <span className="text-xs text-ink-faint">Chapter {meta.number}</span>
+          {meta.notice && <ChapterNotice text={meta.notice} />}
         </div>
         <h3 className="mt-2 font-display text-xl font-semibold tracking-tight md:text-2xl">
           <Link to={base} className="after:absolute after:inset-0 after:rounded-2xl">

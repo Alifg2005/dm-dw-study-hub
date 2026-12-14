@@ -90,6 +90,7 @@ export default chapter;
 ```
 
 - `meta.slug` must equal the file name without the extension (`chapter-07`), and `meta.number` must match it.
+- `meta.notice` is optional. When set, it appears as a red badge on the chapter card and chapter header. Chapter 1 uses it for "Not Included in Final Exam".
 - Rich text supports `**term**`, `` `code` ``, `_{sub}`, and `^{sup}`. Nothing else.
 - Omit a section by leaving its array empty. Never pad a chapter to fill the template.
 

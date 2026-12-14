@@ -1,5 +1,6 @@
 import { NavLink } from 'react-router-dom'
 import type { ChapterMeta } from '../../types/chapter'
+import { ChapterNotice } from './ChapterNotice'
 
 const tabs = [
   { label: 'Review', suffix: '', end: true },
@@ -11,9 +12,10 @@ export function ChapterHeader({ meta }: { meta: ChapterMeta }) {
   return (
     <div className="border-b border-line">
       <div className="mx-auto max-w-7xl px-4 pt-8 sm:px-6 md:pt-12">
-        <p className="text-sm text-ink-soft">
+        <div className="flex flex-wrap items-center gap-2 text-sm text-ink-soft">
           <span className="font-medium text-accent-text">Chapter {meta.number}</span>
-        </p>
+          {meta.notice && <ChapterNotice text={meta.notice} />}
+        </div>
         <h1 className="mt-1 max-w-4xl font-display text-3xl font-semibold leading-tight tracking-tight md:text-5xl">
           {meta.title}
         </h1>
