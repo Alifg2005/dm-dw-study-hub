@@ -4,6 +4,12 @@ A personal academic study platform by **Ali Feras Alghanim**. It provides struct
 
 There are no accounts, backend, database, or API keys. All content is static data generated during development, so the deployed site runs on its own.
 
+## AI-assisted development
+
+This is an AI-assisted project. I planned and organized the course content, gave AI tools the
+instructions and context, guided the development, reviewed the generated results and requested
+improvements. AI tools generated the code.
+
 ## Features
 
 - Chapter reviews with definitions, comparisons, formulas, and worked examples
